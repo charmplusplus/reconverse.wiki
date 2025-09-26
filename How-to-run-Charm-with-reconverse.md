@@ -5,7 +5,7 @@ Incorporates the reconverse communication layer in Charm++, a future replacement
 Installing and running
 ```
 $ git clone charm && git checkout reconverse-support
-$ install with apt-get, brew, yum, etc/module load libfabric
+$ install libfabric with apt-get, brew, yum, module load, etc
 ```
 
 In the charm top-level directory, 
