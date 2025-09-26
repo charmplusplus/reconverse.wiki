@@ -2,7 +2,7 @@ Incorporates the reconverse communication layer in Charm++, a future replacement
 
 Installing and running on Delta
 ```
-$ git clone charm && git checkout reconverse-suport
+$ git clone charm && git checkout reconverse-support
 $ module load libfabric
 ```
 In the charm top-level directory, 
