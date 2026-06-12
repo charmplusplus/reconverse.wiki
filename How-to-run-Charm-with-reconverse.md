@@ -31,3 +31,17 @@ export LD_LIBRARY_PATH=/path/to/charm/lib:$LD_LIBRARY_PATH
 or on mac
 export DYLD_LIBRARY_PATH=/path/to/charm/lib:$DYLD_LIBRARY_PATH
 ```
+
+## ## Running on multiple processes
+
+On cluster machines, use srun with the PMI specified:
+
+`srun -n <processes> --mpi=<pmi2 or cray_shasta or similar> ...`
+
+On local Linux laptops, use lcrun. If you build Charm++ with lcrun autofetched, and you used the multicore-linux-x86_64 build triplet, lcrun is in `<charm_folder>/multicore-linux-x86_64/_deps/lci-src/lcrun`. Run with:
+
+`lcrun -n <processes> ...`
+
+If you are running on a Mac, your Charm program will not be able to find dynamic libraries automatically, throwing an error. Therefore, you will likely need to run with lcrun like so:
+
+`lcrun -n <processes> env DYLD_LIBRARY_PATH=<charm>/lib ...`
