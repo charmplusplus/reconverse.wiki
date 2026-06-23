@@ -27,7 +27,11 @@ Export the following (we are still working on proper linking of the libraries
 
 ```
 export LD_LIBRARY_PATH=/path/to/charm/lib:$LD_LIBRARY_PATH
+```
+
 or on mac
+
+```
 export DYLD_LIBRARY_PATH=/path/to/charm/lib:$DYLD_LIBRARY_PATH
 ```
 
