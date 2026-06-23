@@ -3,6 +3,7 @@ Here is how to run Charm++ with reconverse
 Incorporates the reconverse communication layer in Charm++, a future replacement for Converse that is more sustainable, more lightweight (fewer lines of code), and incorporates LCI (github.com/uiuc-hpc/lci).
 
 Installing and running
+
 ```
 $ git clone charm 
 $ cd charm
@@ -11,6 +12,7 @@ $ install libfabric with apt-get, brew, yum, module load, etc
 ```
 
 In the charm top-level directory, 
+
 ```
 ./build charm++ reconverse-linux-x86_64 --with-production -j8
 ```
