@@ -23,7 +23,7 @@ In user program, change Makefile to point to charm, for example
 CHARMC=/path/to/charm/bin/charmc
 ```
 
-Export the following (we are still working on proper linking of the libraries
+Export the following (we are still working on proper linking of the libraries)
 
 ```
 export LD_LIBRARY_PATH=/path/to/charm/lib:$LD_LIBRARY_PATH
