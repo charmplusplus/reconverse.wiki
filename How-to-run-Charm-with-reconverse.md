@@ -13,6 +13,7 @@ $ install libfabric with apt-get, brew, yum, module load, etc
 In the charm top-level directory, 
 ```
 ./build charm++ reconverse-linux-x86_64 --with-production -j8
+```
 
 In user program, change Makefile to point to charm, for example
 
