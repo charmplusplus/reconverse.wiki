@@ -35,7 +35,13 @@ or on mac
 export DYLD_LIBRARY_PATH=/path/to/charm/lib:$DYLD_LIBRARY_PATH
 ```
 
-## ## Running on multiple processes
+## Build options
+
+Here are reconverse-specific options to pass to the Charm++ build script:
+
+`--with-fetch-reconverse-dir=path/to/reconverse`: Use a user-installed Reconverse build instead of the autofetched version. This allows users to experiment with changes in Reconverse, rebuild Reconverse and Charm++, and run Charm++ code with the Reconverse changes.
+
+## Running on multiple processes
 
 On cluster machines, use srun with the PMI specified:
 
