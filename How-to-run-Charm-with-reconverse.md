@@ -41,6 +41,17 @@ Here are reconverse-specific options to pass to the Charm++ build script:
 
 `--with-fetch-reconverse-dir=path/to/reconverse`: Use a user-installed Reconverse build instead of the autofetched version. This allows users to experiment with changes in Reconverse, rebuild Reconverse and Charm++, and run Charm++ code with the Reconverse changes.
 
+For example, to run branch foo of reconverse:
+```
+$ git clone charm
+cd charm
+git clone reconverse
+cd reconverse
+git checkout foo
+cd ..
+./build charm++ reconverse-linux-x86_64 --with-fetch-reconverse-dir=$PWD/reconverse ...
+```
+
 ## Running on multiple processes
 
 On cluster machines, use srun with the PMI specified:
