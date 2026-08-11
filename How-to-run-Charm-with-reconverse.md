@@ -17,6 +17,8 @@ In the charm top-level directory,
 ./build charm++ reconverse-linux-x86_64 --with-production -j8
 ```
 
+On Macs, replace `reconverse-linux-x86_64` with `reconverse-darwin-arm8`
+
 In user program, change Makefile to point to charm, for example
 
 ```
